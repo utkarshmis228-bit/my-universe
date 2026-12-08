@@ -13,7 +13,7 @@
 #voidCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:none;cursor:grab}#voidCanvas:active{cursor:grabbing}#voidCanvas[data-ready="true"]~.planet-shell{opacity:0;pointer-events:none}.nav-right{align-items:center}.lab-grid{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid var(--line);background:linear-gradient(135deg,#0b1020,#080911);min-height:420px}.lab-visual{position:relative;min-height:420px;display:grid;place-items:center;overflow:hidden;isolation:isolate}.lab-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(156,246,237,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(156,246,237,.055) 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(circle,#000,transparent 75%)}.lab-halo{position:absolute;width:290px;aspect-ratio:1;border:1px solid rgba(156,246,237,.25);border-radius:50%;box-shadow:0 0 90px rgba(180,160,255,.12),inset 0 0 60px rgba(156,246,237,.07);animation:labSpin 16s linear infinite}.lab-halo:after{content:"";position:absolute;inset:30px;border:1px dashed rgba(180,160,255,.5);border-radius:50%}.lab-core{position:relative;display:grid;place-items:center;width:170px;aspect-ratio:1;border-radius:30%;transform:rotate(-25deg);background:radial-gradient(circle at 28% 25%,#c6fff9,#5e85d6 22%,#352b72 53%,#0d1025 75%);box-shadow:0 0 50px rgba(156,246,237,.24),inset -18px -20px 30px #070916;animation:labFloat 5s ease-in-out infinite}.lab-core span{font-size:80px;font-weight:800;color:#d8fff9;text-shadow:0 0 35px #9cf6ed;transform:rotate(25deg)}.lab-caption{position:absolute;bottom:22px;left:24px;color:var(--cyan);font-size:10px}.lab-controls{padding:clamp(28px,5vw,65px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;border-left:1px solid var(--line)}.lab-controls h3{font-size:clamp(30px,4vw,52px);letter-spacing:-.06em;margin:20px 0}.lab-controls p{font-size:13px;line-height:1.9;color:var(--muted)}.lab-buttons{display:flex;flex-wrap:wrap;gap:8px;margin:25px 0}.lab-button{border:1px solid var(--line);background:transparent;padding:12px 14px;font:10px 'DM Mono',monospace}.lab-button.active,.lab-button:hover{background:var(--cyan);color:#071017}.lab-controls .lab-status{color:var(--cyan);font-size:10px;margin:0 0 24px}.lab-visual[data-mode="pulse"] .lab-core{border-radius:50%;animation:labPulse 1.6s ease-in-out infinite}.lab-visual[data-mode="pulse"] .lab-halo{animation-duration:5s}.lab-visual[data-mode="glitch"] .lab-core{border-radius:8%;animation:labGlitch 2s steps(2,end) infinite}.lab-visual[data-mode="glitch"] .lab-halo{border-style:dashed;animation-duration:2s}@keyframes labSpin{to{transform:rotate(360deg)}}@keyframes labFloat{50%{transform:translateY(-17px) rotate(5deg)}}@keyframes labPulse{50%{transform:scale(1.14);filter:hue-rotate(45deg)}}@keyframes labGlitch{0%,90%,100%{transform:translateX(0) rotate(-25deg)}92%{transform:translateX(9px) rotate(15deg)}95%{transform:translateX(-9px) rotate(-15deg)}}@media(max-width:760px){.nav-right{gap:9px;font-size:8px}.lab-grid{grid-template-columns:1fr}.lab-visual{min-height:310px}.lab-controls{border-left:0;border-top:1px solid var(--line)}.lab-halo{width:240px}.lab-core{width:145px}}@media(prefers-reduced-motion:reduce){.lab-core,.lab-halo{animation:none!important}}
 </style></head><body>
 <header class="wrap nav"><a class="logo" href="#top">U<span>×</span> V / DIGITAL ARCHIVE</a><div class="nav-right"><span class="live"><i></i> AVAILABLE FOR WHAT'S NEXT</span><a href="#work">ARCHIVE</a><a href="#voidcello">VOIDCELLO LAB ↗</a></div></header>
-<main id="top"><section class="wrap hero"><div><div class="kicker">UTKARSH × VOIDCELLO / PERSONAL UNIVERSE</div><h1>BEYOND<br><span class="stroke">THE</span><br><span class="color">ORDINARY.</span></h1><p class="lead">The digital archive of <b>Utkarsh</b> and the creative laboratory <b>VOIDCELLO</b> — exploring the intersection of technology, curiosity, and things that feel a little like the future. Not a finished product. A <b>work in progress.</b></p><div class="cta"><a class="btn main" href="#work">EXPLORE THE ARCHIVE ↘</a><a class="btn" href="#voidcello">ENTER VOIDCELLO ↗</a><button class="btn" id="soundBtn">SOUND: OFF ◌</button></div><div class="hero-foot"><div>STATUS<b>IN THE MAKING</b></div><div>INTERESTS<b>CODE / DESIGN / TECH</b></div><div>BUILD<b>001—∞</b></div></div></div>
+<main id="top"><section class="wrap hero"><div><div class="kicker">UTKARSH × VOIDCELLO / PERSONAL UNIVERSE</div><h1>BEYOND<br><span class="stroke">THE</span><br><span class="color">ORDINARY.</span></h1><p class="lead">The digital archive of <b>Utkarsh</b> and the creative laboratory <b>VOIDCELLO</b> — exploring the intersection of technology, curiosity, and things that feel a little like the future. Not a finished product. A <b>work in progress.</b></p><div class="cta"><a class="btn main" href="#work">EXPLORE THE ARCHIVE ↘</a><a class="btn" href="#voidcello">ENTER VOIDCELLO ↗</a><a class="btn" href="#software">VOID TRANSFER ↓</a><button class="btn" id="soundBtn">SOUND: OFF ◌</button></div><div class="hero-foot"><div>STATUS<b>IN THE MAKING</b></div><div>INTERESTS<b>CODE / DESIGN / TECH</b></div><div>BUILD<b>001—∞</b></div></div></div>
 <div class="scene" id="scene"><div class="scene-grid"></div><div class="orbit"></div><div class="orbit o2"></div><canvas id="voidCanvas" aria-label="Interactive three-dimensional cosmic sculpture"></canvas><div class="planet-shell" id="planetShell"><div class="planet"></div><div class="planet-ring"></div></div><div class="float-label fl1"><b>SYS / 001</b>WORLD GENERATING</div><div class="float-label fl2"><b>CORE SIGNAL</b>CURIOUS BY DESIGN</div><div class="float-label fl3"><b>BUILD STATUS</b>EVOLVING ↗</div></div></section>
 <div class="ticker"><div><span>MAKE THINGS THAT MATTER</span><em>✳</em><span>STAY CURIOUS</span><em>✳</em><span>BUILD IN PUBLIC</span><em>✳</em><span>LEARN BY MAKING</span><em>✳</em><span>MAKE THINGS THAT MATTER</span><em>✳</em><span>STAY CURIOUS</span><em>✳</em><span>BUILD IN PUBLIC</span><em>✳</em><span>LEARN BY MAKING</span></div></div>
 <section class="wrap section" id="about"><div class="section-top reveal"><div><div class="section-num">01 / THE INTENTION</div><h2>Curiosity, with<br><span class="color">some direction.</span></h2></div><p class="section-intro">The internet is full of noise. I want to make things that make someone stop, look closer, and wonder how they work.</p></div><div class="manifesto">
@@ -22,7 +22,169 @@
 <article class="project large reveal"><div class="project-head"><span>EXPERIMENT / 001</span><span>VISUAL SYSTEMS</span></div><div class="project-art"><div class="mini-planet"></div></div><div><h3>Digital Universe</h3><p>A personal website exploring depth, motion, atmosphere, and interaction in a small browser window.</p><span class="tag">HTML / CSS</span><span class="tag">JAVASCRIPT</span><span class="tag">INTERACTION</span></div></article>
 <article class="project reveal"><div class="project-head"><span>EXPERIMENT / 002</span><span>IN PROGRESS</span></div><div class="wave-art" id="waveArt"></div><div><h3>Signal / Noise</h3><p>A visual study of rhythm, light, and generative motion.</p><span class="tag">GENERATIVE DESIGN</span></div></article>
 <article class="project reveal"><div class="project-head"><span>EXPERIMENT / 003</span><span>ON THE RADAR</span></div><div><h3>Open systems.</h3><p>Learning to build with open tools, explore Linux, and understand what runs beneath the surface.</p><span class="tag">LINUX</span><span class="tag">LEARNING LOG</span></div></article></div></section>
-<section class="wrap section" id="voidcello"><div class="section-top reveal"><div><div class="section-num">03 / CREATIVE DIMENSION</div><h2>Enter the<br><span class="color">VOIDCELLO LAB.</span></h2></div><p class="section-intro">A playground for motion, code and experiments. Choose a signal and watch the universe respond.</p></div><div class="lab-grid reveal"><div class="lab-visual" id="labVisual"><div class="lab-halo"></div><div class="lab-core" id="labCore"><span>V</span></div><div class="lab-caption mono" id="labCaption">SIGNAL 01 / ORBIT</div></div><div class="lab-controls"><div class="section-num">INTERACTIVE / 001</div><h3>Shape the signal.</h3><p>Switch between three visual modes. Drag the 3D object above, or explore this responsive creative system.</p><div class="lab-buttons"><button type="button" class="lab-button active" data-mode="orbit" aria-pressed="true">01 / ORBIT</button><button type="button" class="lab-button" data-mode="pulse" aria-pressed="false">02 / PULSE</button><button type="button" class="lab-button" data-mode="glitch" aria-pressed="false">03 / GLITCH</button></div><p class="mono lab-status" id="labStatus" role="status">SYSTEM READY · ORBIT MODE</p><a class="btn" href="#terminal">OPEN UTKARSH.SYS ↗</a></div></div></section><section class="wrap section" id="terminal"><div class="section-top reveal"><div><div class="section-num">04 / INTERACTIVE NODE</div><h2>Talk to the<br><span class="color">machine.</span></h2></div><p class="section-intro">A tiny command-line interface hidden in plain sight. Type a command and see what answers.</p></div><div class="terminal-panel reveal"><div class="term-bar"><i class="term-dot"></i><i class="term-dot"></i><i class="term-dot"></i><span class="term-title">UTKARSH.SYS — LOCAL NODE</span></div><div class="term-body" id="termOutput">BOOT SEQUENCE COMPLETE.
+<section class="wrap section" id="voidcello"><div class="section-top reveal"><div><div class="section-num">03 / CREATIVE DIMENSION</div><h2>Enter the<br><span class="color">VOIDCELLO LAB.</span></h2></div><p class="section-intro">A playground for motion, code and experiments. Choose a signal and watch the universe respond.</p></div><div class="lab-grid reveal"><div class="lab-visual" id="labVisual"><div class="lab-halo"></div><div class="lab-core" id="labCore"><span>V</span></div><div class="lab-caption mono" id="labCaption">SIGNAL 01 / ORBIT</div></div><div class="lab-controls"><div class="section-num">INTERACTIVE / 001</div><h3>Shape the signal.</h3><p>Switch between three visual modes. Drag the 3D object above, or explore this responsive creative system.</p><div class="lab-buttons"><button type="button" class="lab-button active" data-mode="orbit" aria-pressed="true">01 / ORBIT</button><button type="button" class="lab-button" data-mode="pulse" aria-pressed="false">02 / PULSE</button><button type="button" class="lab-button" data-mode="glitch" aria-pressed="false">03 / GLITCH</button></div><p class="mono lab-status" id="labStatus" role="status">SYSTEM READY · ORBIT MODE</p><a class="btn" href="#terminal">OPEN UTKARSH.SYS ↗</a></div></div></section>
+<section class="wrap section" id="software">
+<style>
+#software .software-panel {
+    background: #080808;
+    border: 1px solid #333;
+    border-radius: 24px;
+    padding: clamp(20px, 5vw, 48px);
+    color: #eee;
+}
+#software .software-logo {
+    width: 180px;
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+#software .software-title {
+    font-size: clamp(38px, 7vw, 80px);
+    letter-spacing: -2px;
+    text-align: center;
+}
+#software .software-subtitle {
+    color: #aaa;
+    text-align: center;
+    margin: 16px 0;
+}
+#software .software-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%,260px),1fr));
+    gap: 18px;
+    margin-top: 32px;
+}
+#software .software-card {
+    background: #121212;
+    border: 1px solid #303030;
+    border-radius: 18px;
+    padding: 24px;
+}
+#software .software-card p {
+    color: #aaa;
+    margin: 12px 0;
+    line-height: 1.7;
+}
+#software .software-btn {
+    display: block;
+    background: #e4e4e7;
+    color: #080808;
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 800;
+    margin-top: 20px;
+}
+#software .software-btn:hover {
+    background: #fff;
+}
+#software .software-note {
+    margin-top: 28px;
+    padding: 18px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+#software .software-credit {
+    text-align: center;
+    margin-top: 30px;
+    color: #aaa;
+    font-size: 13px;
+}
+#software .software-credit a {
+    color: #eee;
+}
+</style>
+
+<div class="section-top">
+    <div>
+        <div class="section-num">SOFTWARE / 001</div>
+        <h2>VOIDCELLO<br>Software Lab.</h2>
+    </div>
+    <p class="section-intro">
+        Real software. Real problems. Built from curiosity.
+    </p>
+</div>
+
+<div class="software-panel">
+
+    <img class="software-logo"
+         src="assets/voidcello.jpg"
+         alt="VOIDCELLO logo">
+
+    <h2 class="software-title">VOID Transfer.</h2>
+
+    <p class="software-subtitle">
+        Seamless. Wireless. Local.
+    </p>
+
+    <p class="software-subtitle">
+        Transfer files between Android and Windows
+        without cables or cloud storage.
+    </p>
+
+    <div class="software-grid">
+
+        <div class="software-card">
+            <div class="section-num">01 / DESKTOP</div>
+            <h3>Windows</h3>
+            <p>64-bit Windows application<br>
+            NSIS setup installer (.exe)</p>
+            <a class="software-btn"
+               href="#void-beta-access">
+                REQUEST WINDOWS ACCESS
+            </a>
+        </div>
+
+        <div class="software-card">
+            <div class="section-num">02 / MOBILE</div>
+            <h3>Android</h3>
+            <p>Native Android application<br>
+            QR pairing and two-way file sharing</p>
+            <a class="software-btn"
+               href="#void-beta-access">
+                REQUEST ANDROID ACCESS
+            </a>
+        </div>
+
+    </div>
+
+    <div class="software-note">
+        <h3>Getting started</h3>
+        01. Install both applications.<br>
+        02. Connect devices to the same Wi-Fi.<br>
+        03. Open VOID Transfer on Windows.<br>
+        04. Scan the QR code using Android.<br>
+        05. Enter the pairing code and transfer files.
+    </div>
+
+    <div class="software-note" id="void-beta-access">
+        <strong>PRIVATE BETA</strong><br>
+        Currently available to trusted testers.
+        Use a trusted local network and non-sensitive
+        files only. Transfer encryption is under development.
+        <br><br>
+        Contact @voidcello to request access.
+        <a class="software-btn"
+           href="https://www.instagram.com/voidcello/"
+           target="_blank"
+           rel="noopener noreferrer">
+            CONTACT VOIDCELLO
+        </a>
+    </div>
+
+    <div class="software-credit">
+        DESIGNED &amp; DEVELOPED BY<br>
+        <strong>Utkarsh</strong><br><br>
+        A VOIDCELLO PRODUCT
+    </div>
+
+</div>
+</section>
+<section class="wrap section" id="terminal"><div class="section-top reveal"><div><div class="section-num">04 / INTERACTIVE NODE</div><h2>Talk to the<br><span class="color">machine.</span></h2></div><p class="section-intro">A tiny command-line interface hidden in plain sight. Type a command and see what answers.</p></div><div class="terminal-panel reveal"><div class="term-bar"><i class="term-dot"></i><i class="term-dot"></i><i class="term-dot"></i><span class="term-title">UTKARSH.SYS — LOCAL NODE</span></div><div class="term-body" id="termOutput">BOOT SEQUENCE COMPLETE.
 DIGITAL ARCHIVE CONNECTED.
 Type "help" to list available commands.</div><form class="term-form" id="termForm"><span>visitor@universe:~$</span><input id="termInput" aria-label="Terminal command" autocomplete="off" spellcheck="false" placeholder="type help..."><button type="submit">EXECUTE ↵</button></form></div></section>
 <!-- CYBER CITY Gaming Section --><section id="cyber-city-section" style="
