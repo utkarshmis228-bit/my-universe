@@ -109,29 +109,265 @@
     </p>
 </div>
 
+
+<style>
+#software .void-version {
+    display: table;
+    margin: 18px auto;
+    padding: 9px 16px;
+    border: 1px solid #555;
+    border-radius: 30px;
+    color: #ddd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+#software .void-headline {
+    color: #f5f5f5;
+    font-size: clamp(28px, 5vw, 48px);
+    margin: 24px 0 12px;
+}
+
+#software .void-connectivity {
+    margin: 32px 0;
+    padding: 28px 16px;
+    border: 1px solid #555;
+    border-radius: 18px;
+    background: radial-gradient(
+        ellipse at top, #252525, #080808 75%
+    );
+}
+
+#software .void-flow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 24px 0;
+}
+
+#software .void-flow span {
+    font-size: clamp(12px, 3vw, 20px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #eee;
+}
+
+#software .void-flow strong {
+    font-size: 46px;
+    color: #ccc;
+}
+
+#software .void-connectivity h3 {
+    color: #eee;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+#software .void-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+    text-align: left;
+}
+
+#software .void-feature {
+    padding: 20px 16px;
+    border: 1px solid #333;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #191919, #080808);
+    transition: transform .25s, border-color .25s;
+}
+
+#software .void-feature:hover {
+    transform: translateY(-3px);
+    border-color: #aaa;
+}
+
+#software .void-feature strong {
+    display: block;
+    color: #eee;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+#software .void-feature span {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+#software .void-symbol {
+    color: #ddd;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+#software .void-wide {
+    grid-column: 1 / -1;
+}
+
+#software .void-tagline {
+    color: #999;
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+#software .void-section-label {
+    margin-top: 36px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    #software .void-feature {
+        padding: 14px 12px;
+    }
+
+    #software .void-feature strong {
+        font-size: 13px;
+    }
+
+    #software .void-flow {
+        gap: 12px;
+    }
+}
+</style>
 <div class="software-panel">
 
     <img class="software-logo"
          src="assets/voidcello.jpg"
          alt="VOIDCELLO logo">
 
-    <h2 class="software-title">VOID Transfer.</h2>
+    
+<h2 class="software-title">VOID Transfer.</h2>
 
-    <p class="software-subtitle">
-        Seamless. Wireless. Local.
-    </p>
+<div class="void-version">
+    METALLIC ECLIPSE / v1.5.0
+</div>
 
-    <p class="software-subtitle">
-        Transfer files between Android and Windows
-        without cables or cloud storage.
-    </p>
+<h2 class="void-headline">Beyond cables.</h2>
 
-    <div class="software-grid">
+<p class="software-subtitle">
+    Your phone. Your computer. One seamless connection.
+    Transfer files wirelessly without cables, cloud storage
+    or an internet connection.
+</p>
+
+<div class="void-connectivity">
+
+    <div class="section-num">
+        CROSS-DEVICE CONNECTIVITY
+    </div>
+
+    <div class="void-flow">
+        <span>ANDROID</span>
+        <strong>⇄</strong>
+        <span>DESKTOP</span>
+    </div>
+
+    <h3>Send anything. Both ways.</h3>
+
+    <div class="void-features">
+
+        <div class="void-feature">
+            <div class="void-symbol">↗</div>
+            <strong>Phone to Desktop</strong>
+            <span>Move photos, videos, documents and
+            downloads directly to your computer.</span>
+        </div>
+
+        <div class="void-feature">
+            <div class="void-symbol">↙</div>
+            <strong>Desktop to Phone</strong>
+            <span>Send files, media and documents
+            directly to your Android device.</span>
+        </div>
+
+        <div class="void-feature void-wide">
+            <div class="void-symbol">⇄</div>
+            <strong>Desktop to Desktop</strong>
+            <span>Transfer multiple files, entire folders
+            and large projects between computers.</span>
+        </div>
+
+    </div>
+
+    <div class="void-tagline">
+        NO CABLES · NO CLOUD · NO INTERNET
+    </div>
+
+</div>
+
+<div class="section-num void-section-label">
+    ENGINEERED FOR FREEDOM / DESKTOP v1.5
+</div>
+
+<div class="void-features">
+
+    <div class="void-feature">
+        <strong>100 GB</strong>
+        <span>Maximum supported size per file</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Nearby Discovery</strong>
+        <span>Automatically discover nearby desktops</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Batch Transfer</strong>
+        <span>Multiple files and complete folders</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Drag &amp; Drop</strong>
+        <span>Drop files and folders to send</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>TLS Encryption</strong>
+        <span>Encrypted network connections</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>PIN Pairing</strong>
+        <span>Six-digit device pairing</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>SHA-256</strong>
+        <span>File integrity verification</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Live Progress</strong>
+        <span>Real-time transfer monitoring</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Receiver Approval</strong>
+        <span>Accept or decline desktop transfers</span>
+    </div>
+
+    <div class="void-feature">
+        <strong>Local First</strong>
+        <span>No cloud uploads required</span>
+    </div>
+
+</div>
+
+<div class="section-num void-section-label">
+    DOWNLOAD / CHOOSE YOUR PLATFORM
+</div>
+
+<div class="software-grid">
 
         <div class="software-card">
             <div class="section-num">01 / DESKTOP</div>
             <h3>Windows</h3>
-            <p>64-bit Windows application<br>
+            <p>v1.5.0 Metallic Eclipse — Windows x64<br>
             NSIS setup installer (.exe)</p>
             <a class="software-btn"
                href="downloads/VOID-Transfer-Windows.exe" download>
@@ -154,18 +390,19 @@
 
     <div class="software-note">
         <h3>Getting started</h3>
-        01. Install both applications.<br>
-        02. Connect devices to the same Wi-Fi.<br>
-        03. Open VOID Transfer on Windows.<br>
-        04. Scan the QR code using Android.<br>
-        05. Enter the pairing code and transfer files.
+        01. Install VOID Transfer on your devices.<br>
+        02. Connect devices to the same local network.<br>
+        03. Discover nearby desktops or scan the QR code on Android.<br>
+        04. Enter the pairing code to connect.<br>
+        05. Send and receive files wirelessly.
     </div>
 
     <div class="software-note" id="void-beta-access">
-        <strong>PRIVATE BETA</strong><br>
-        Currently available to trusted testers.
-        Use a trusted local network and non-sensitive
-        files only. Transfer encryption is under development.
+        <strong>v1.5.0 PREVIEW</strong><br>
+        TLS-encrypted connections are implemented.
+        Use trusted local networks and non-sensitive files.
+        Full cross-device testing, 100 GB transfer validation
+        and further security hardening are pending.
         <br><br>
         Contact @voidcello to request access.
         <a class="software-btn"
